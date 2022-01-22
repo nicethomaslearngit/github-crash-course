@@ -5,3 +5,4 @@ linka
 pottan 1st
 pottan 2nd
 pottan 3rd
+ new pottan
