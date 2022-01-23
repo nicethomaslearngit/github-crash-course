@@ -7,3 +7,4 @@ pottan 2nd
 pottan 3rd
  new pottan
  barnch pottan
+ adding rebase
